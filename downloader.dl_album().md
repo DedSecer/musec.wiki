@@ -1,4 +1,4 @@
-#### dl_album(mid, ct=0, path, platform, download_info, uin, cookies, errcha, sformat)
+#### dl_album(mid, ct, path, platform, download_info, uin, cookies, errcha, sformat)
 * `mid`<*string*>: QQ音乐专辑详细信息页面URL中的一串标识符，如*叶惠美*的详细信息页面为`https://y.qq.com/n/yqq/album/000MkMni19ClKG.html`,则`mid`为`000MkMni19ClKG`。
 * `ct`<*int*>: 从第*ct*首歌下载（顺序依据QQ音乐中的排列），默认为0。
 * `path`<*string*>: 下载文件保存目录。
