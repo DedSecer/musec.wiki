@@ -1,4 +1,3 @@
-## 配置文件`setting.json`
 * `uin`<*string*>:  `cookies`对应账号的QQ号
 * `donwload_path`<*string*>:  下载文件保存目录
 * `download_info`<*bool*>:  是否将歌曲信息保存到音乐文件中
@@ -6,3 +5,4 @@
 * `error_cha`<*string*>:  文件系统中文件名中的违规字符，一般设置为`null`
 * `cookies_str`<*string*>:  *y.qq.com*的cookie，格式为`xxx=xxx; xxx=xxx;...`
 
+源文件:[setting.json](https://github.com/dedSecer/musec/blob/master/config/setting.json)
